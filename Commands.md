@@ -138,31 +138,60 @@ bp group mod info
 **Permission:** bungeeperms.group.default  
 **Description:** 
 
-**Command:** `/bungeeperms`  
-**Permission:** bungeeperms.  
+**Command:** `/bungeeperms group <groupname> display <displayname> [server [world]]`  
+**Permission:** bungeeperms.group.display  
 **Description:** 
 
-**Command:** `/bungeeperms`  
-**Permission:** bungeeperms.  
+**Command:** `/bungeeperms group <groupname> prefix <prefix> [server [world]]`  
+**Permission:** bungeeperms.group.prefix  
 **Description:** 
 
-**Command:** `/bungeeperms`  
-**Permission:** bungeeperms.  
+**Command:** `/bungeeperms group <groupname> suffix <suffix> [server [world]]`  
+**Permission:** bungeeperms.group.suffix  
 **Description:** 
 
-**Command:** `/bungeeperms`  
-**Permission:** bungeeperms.  
+**Command:** `/bungeeperms group <groupname> addperm <permission> [server [world]]`  
+**Permission:** bungeeperms.group.perms.add  
 **Description:** 
 
-**Command:** `/bungeeperms`  
-**Permission:** bungeeperms.  
+**Command:** `/bungeeperms group <groupname> removeperm <permission> [server [world]]`  
+**Permission:** bungeeperms.group.perms.remove  
 **Description:** 
 
-**Command:** `/bungeeperms`  
-**Permission:** bungeeperms.  
+**Command:** `/bungeeperms group <groupname> has <permission> [server [world]]`  
+**Permission:** bungeeperms.group.perms.has  
 **Description:** 
 
-**Command:** `/bungeeperms`  
-**Permission:** bungeeperms.  
+**Command:** `/bungeeperms group <groupname> list`  
+**Permission:** bungeeperms.group.perms.list  
 **Description:** 
 
+**Command:** `/bungeeperms promote <username> [ladder]`  
+**Permission:** bungeeperms.promote  
+**Description:** 
+
+**Command:** `/bungeeperms demote <username> [ladder]`  
+**Permission:** bungeeperms.demote  
+**Description:** 
+
+## Maintenance Commands
+
+**Command:** `/bungeeperms format`  
+**Permission:** bungeeperms.format  
+**Description:** 
+
+**Command:** `/bungeeperms cleanup`  
+**Permission:** bungeeperms.cleanup  
+**Description:** 
+
+**Command:** `/bungeeperms backend [yaml|mysql|mysql2]`  
+**Permission:** bungeeperms.backend  
+**Description:** 
+
+**Command:** `/bungeeperms migrate <backend [yaml|mysql|mysql2]|useuuid [true|false]|uuidplayerdb [None,YAML|MySQL]>`  
+**Permission:** bungeeperms.migrate  
+**Description:** 
+
+**Command:** `/bungeeperms uuid <player|uuid> [-rm]`  
+**Permission:** bungeeperms.uuid  
+**Description:** 
