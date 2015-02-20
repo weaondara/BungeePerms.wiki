@@ -10,12 +10,12 @@ All BungeePerms commands begin with /bungeeperms. You can also use the /bp alias
 **Permission:** bungeeperms.reload  
 **Description:** Reloads the permissions from the database or YAML file.
 
+## Managing Users
+
 **Command:** `/bungeeperms users [-c]`  
 **Permission:** bungeeperms.users.list  
 **Description:** Lists all users. Adding -c parameter counts the users instead.
 
-
-## Managing Users
 **Command:** `/bungeeperms user <username> info`  
 **Permission:** bungeeperms.user.info  
 **Description:** Shows information about the given username.  
@@ -72,7 +72,97 @@ ___
 **Command:** `/bungeeperms user <username> setgroup <groupname>`  
 **Permission:** bungeeperms.user.group.set  
 **Description:** Sets the given group as the main group for the given user. **TODO** fill out what "main group" is along with use-case.
-___
+
+**Command:** `/bungeeperms user <username> groups`  
+**Permission:** bungeeperms.user.groups  
+**Description:** Lists the groups the given username is in.
+
+## Managing Groups
+
+**Command:** `/bungeeperms groups`  
+**Permission:** bungeeperms.groups  
+**Description:** Lists all groups.
+
+**Command:** `/bungeeperms group <groupname> info`  
+**Permission:** bungeeperms.group.info  
+**Description:** Shows information about the given group.
+**Example:**  
+```
+bp group mod info
+[INFO] Info to group mod:
+[INFO] Inheritances: citizen (11)
+[INFO] Group permissions: 40
+[INFO] Rank: 10
+[INFO] Weight: 1000
+[INFO] Ladder: default
+[INFO] Default: FALSE
+[INFO] Effective permissions: 71
+[INFO] Dislay name: (none)
+[INFO] Prefix: [mod]
+[INFO] Suffix: (none)
+```
+
+**Command:** `/bungeeperms group <groupname> users [-c]`  
+**Permission:** bungeeperms.group.users  
+**Description:** Lists the usernames in the given group. Adding -c parameter counts the number of members instead.
+
+**Command:** `/bungeeperms group <groupname> create`  
+**Permission:** bungeeperms.group.create  
+**Description:** 
+
+**Command:** `/bungeeperms group <groupname> delete`  
+**Permission:** bungeeperms.group.delete  
+**Description:** 
+
+**Command:** `/bungeeperms group <groupname> addinherit <group>`  
+**Permission:** bungeeperms.group.inheritances.add  
+**Description:** 
+
+**Command:** `/bungeeperms group <groupname> removeinherit <group>`  
+**Permission:** bungeeperms.group.inheritances.remove  
+**Description:** 
+
+**Command:** `/bungeeperms group <groupname> rank <new rank>`  
+**Permission:** bungeeperms.group.rank  
+**Description:** 
+
+**Command:** `/bungeeperms group <groupname> weight <new weight>`  
+**Permission:** bungeeperms.group.weight  
+**Description:** 
+
+**Command:** `/bungeeperms group <groupname> ladder <new ladder>`  
+**Permission:** bungeeperms.group.ladder  
+**Description:** 
+
+**Command:** `/bungeeperms group <groupname> default <true|false>`  
+**Permission:** bungeeperms.group.default  
+**Description:** 
+
 **Command:** `/bungeeperms`  
 **Permission:** bungeeperms.  
 **Description:** 
+
+**Command:** `/bungeeperms`  
+**Permission:** bungeeperms.  
+**Description:** 
+
+**Command:** `/bungeeperms`  
+**Permission:** bungeeperms.  
+**Description:** 
+
+**Command:** `/bungeeperms`  
+**Permission:** bungeeperms.  
+**Description:** 
+
+**Command:** `/bungeeperms`  
+**Permission:** bungeeperms.  
+**Description:** 
+
+**Command:** `/bungeeperms`  
+**Permission:** bungeeperms.  
+**Description:** 
+
+**Command:** `/bungeeperms`  
+**Permission:** bungeeperms.  
+**Description:** 
+
