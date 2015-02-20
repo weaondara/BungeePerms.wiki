@@ -1,79 +1,78 @@
-/bungeeperms - Welcomes you to BungeePerms
+All BungeePerms commands begin with /bungeeperms. You can also use the /bp alias in place of /bungeeperms for convenience.
 
-/bungeeperms help - Shows this help
+## General Commands
 
-/bungeeperms reload - Reloads the permissions
+**Command:** `/bungeeperms help`  
+**Permission:** bungeeperms.help  
+**Description:** Shows help on BungeePerms commands.
 
-/bungeeperms users [-c] - Lists the users [or shows the amount of them]
+**Command:** `/bungeeperms reload`  
+**Permission:** bungeeperms.reload  
+**Description:** Reloads the permissions from the database or YAML file.
 
-/bungeeperms user <username> info - Shows information to the given user
+**Command:** `/bungeeperms users [-c]`  
+**Permission:** bungeeperms.users.list  
+**Description:** Lists all users. Adding -c parameter counts the users instead.
 
-/bungeeperms user <username> addperm <permission> [server [world]] - Adds a permission to the given user
 
-/bungeeperms user <username> removeperm <permission> [server [world]] - Remove a permission from the given user
+## Managing Users
+**Command:** `/bungeeperms user <username> info`  
+**Permission:** bungeeperms.user.info  
+**Description:** Shows information about the given username.  
+**Example:**
+```
+bungeeperms user tuxillator info
+[INFO] About tuxillator
+[INFO] UUID: aa868438-e18e-4b14-b7a5-6490bc29273f
+[INFO] Groups: mod (40)
+[INFO] Effective permissions: 77
+```
 
-/bungeeperms user <username> has <permission> [server [world]] - Checks if the given user has the given permission
+**Command:** `/bungeeperms user <username> addperm <permission> [server [world]]`  
+**Permission:** bungeeperms.user.perms.add  
+**Description:** Adds a permission to the given username. Server and world are optional; if included the permission is only provided for the given world/server.  
+**Example:**  
+To give `tuxillator` access to the BungeeCord `/server` command...
+```
+/bungeeperms user tuxillator addperm bungeecord.command.server
+```
 
-/bungeeperms user <username> list - Lists the permissions of the given user
+**Command:** `/bungeeperms user <username> removeperm <permission> [server [world]]`  
+**Permission:** bungeeperms.user.perms.remove  
+**Description:** Removes a permission from the given username. Server and world are optional; if included the permission is only removed for the given world/server.  
+**Example:**  
+To give remove access earlier given to the BungeeCord `/server` command...
+```
+/bungeeperms user tuxillator addperm bungeecord.command.server
+```
 
-/bungeeperms user <username> addgroup <groupname> - Added the given group to the given user
+**Command:** `/bungeeperms user <username> has <permission> [server [world]]`  
+**Permission:** bungeeperms.user.perms.has  
+**Description:** Checks if the given user has the given permission. Server and world are optional; if included the permission is only considered for the given world/server.
 
-/bungeeperms user <username> removegroup <groupname> - Removes the given group from the given user
+**Command:** `/bungeeperms user <username> list`  
+**Permission:** bungeeperms.user.perms.list  
+**Description:** Lists the permissions of the given username. Each permission will have a suffix in brackets identifying how the permissions resolver determined this entry, and for which servers/worlds if applicable.  
+**Example:**
+```
+teleportsigns.use (visitor)
+minecraft.command.gamemode (own | lobby)
+```
+These rules show the username in question has permission to use TeleportSigns via membership of the `visitor` group. He can also set the gamemode on the `lobby `server via the permission being applied directly to his username.
 
-/bungeeperms user <username> setgroup <groupname> - Sets the given group as the main group for the given user
-
-/bungeeperms user <username> groups - Lists the groups the given user is in
-
-/bungeeperms groups - Lists the groups
-
-/bungeeperms group <groupname> info - Shows information about the given group
-
-/bungeeperms group <groupname> users [-c] - Lists the users of the given group [or shows the amount of them]
-
-/bungeeperms group <groupname> create - Create a group with the given name
-
-/bungeeperms group <groupname> delete - Create the given group
-
-/bungeeperms group <groupname> addinherit <group> - Adds a inheritance to the given group
-
-/bungeeperms group <groupname> removeinherit <group> - Remove a inheritance from the given group
-
-/bungeeperms group <groupname> rank <new rank> - Sets the rank for the given group
-
-/bungeeperms group <groupname> weight <new weight> - Sets the weight for the given group
-
-/bungeeperms group <groupname> ladder <new ladder> - Sets the ladder for the given group
-
-/bungeeperms group <groupname> default <true|false> - Determines whether the given group is a default group or not
-
-/bungeeperms group <groupname> display <displayname> [server [world]] - Sets the display name for the given group
-
-/bungeeperms group <groupname> prefix <prefix> [server [world]] - Sets the prefix for the given group
-
-/bungeeperms group <groupname> suffix <suffix> [server [world]] - Sets the suffix for the given group
-
-/bungeeperms group <groupname> addperm <permission> [server [world]] - Adds a permission to the given group
-
-/bungeeperms group <groupname> removeperm <permission> [server [world]] - Remove a permission from the given group
-
-/bungeeperms group <groupname> has <permission> [server [world]] - Checks if the given group has the given 
-permission
-
-/bungeeperms group <groupname> list - Lists the permissions of the given group
-
-/bungeeperms promote <username> [ladder] - Promotes the given user to the next rank
-
-/bungeeperms demote <username> [ladder] - Demotes the given user to the previous rank
-
-/bungeeperms format - Reformates the permission.yml or mysql table -  BE CAREFUL
-
-/bungeeperms cleanup - Cleans up the permission.yml or mysql table -  !BE VERY CAREFUL! - removes a lot of players 
-from the permissions.yml if configured
-
-/bungeeperms backend [yaml|mysql|mysql2] - Shows the used permissions database (file or mysql table) [or migrates 
-to the given database] -  !BE CAREFUL! (MAKE A BACKUP BEFORE EXECUTING)
-
-/bungeeperms migrate <backend [yaml|mysql|mysql2]|useuuid [true|false]|uuidplayerdb [None,YAML|MySQL]> - Does 
-migrations of different data (permissions, uuid) or shows status -  !BE CAREFUL! (MAKE A BACKUP BEFORE EXECUTING)
-
-/bungeeperms uuid <player|uuid> [-rm] - Gets the UUID of a player from database (-r: reverse; -m: ask mojang)
+___
+**Command:** `/bungeeperms user <username> addgroup <groupname>`  
+**Permission:** bungeeperms.user.group.add  
+**Description:** Adds the username to the given group. Note the user will automatically have implicit membership to all parent groups.
+___
+**Command:** `/bungeeperms user <username> removegroup <groupname>`  
+**Permission:** bungeeperms.user.group.remove  
+**Description:** Removes the username from the given group.
+___
+**Command:** `/bungeeperms user <username> setgroup <groupname>`  
+**Permission:** bungeeperms.user.group.set  
+**Description:** Sets the given group as the main group for the given user. **TODO** fill out what "main group" is along with use-case.
+___
+**Command:** `/bungeeperms`  
+**Permission:** bungeeperms.  
+**Description:** 
