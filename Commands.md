@@ -108,90 +108,90 @@ bp group mod info
 
 **Command:** `/bungeeperms group <groupname> create`  
 **Permission:** bungeeperms.group.create  
-**Description:** 
+**Description:** Create the given group
 
 **Command:** `/bungeeperms group <groupname> delete`  
 **Permission:** bungeeperms.group.delete  
-**Description:** 
+**Description:** Delete the given group
 
 **Command:** `/bungeeperms group <groupname> addinherit <group>`  
 **Permission:** bungeeperms.group.inheritances.add  
-**Description:** 
+**Description:** Adds a inheritance to the given group
 
 **Command:** `/bungeeperms group <groupname> removeinherit <group>`  
 **Permission:** bungeeperms.group.inheritances.remove  
-**Description:** 
+**Description:** Remove a inheritance from the given group
 
 **Command:** `/bungeeperms group <groupname> rank <new rank>`  
 **Permission:** bungeeperms.group.rank  
-**Description:** 
+**Description:** Sets the rank for the given group
 
 **Command:** `/bungeeperms group <groupname> weight <new weight>`  
 **Permission:** bungeeperms.group.weight  
-**Description:** 
+**Description:** Sets the weight for the given group
 
 **Command:** `/bungeeperms group <groupname> ladder <new ladder>`  
 **Permission:** bungeeperms.group.ladder  
-**Description:** 
+**Description:** Sets the ladder for the given group
 
 **Command:** `/bungeeperms group <groupname> default <true|false>`  
 **Permission:** bungeeperms.group.default  
-**Description:** 
+**Description:** Determines whether the given group is a default group or not
 
 **Command:** `/bungeeperms group <groupname> display <displayname> [server [world]]`  
 **Permission:** bungeeperms.group.display  
-**Description:** 
+**Description:** Sets the display name for the given group
 
 **Command:** `/bungeeperms group <groupname> prefix <prefix> [server [world]]`  
 **Permission:** bungeeperms.group.prefix  
-**Description:** 
+**Description:** Sets the prefix for the given group
 
 **Command:** `/bungeeperms group <groupname> suffix <suffix> [server [world]]`  
 **Permission:** bungeeperms.group.suffix  
-**Description:** 
+**Description:** Sets the suffix for the given group
 
 **Command:** `/bungeeperms group <groupname> addperm <permission> [server [world]]`  
 **Permission:** bungeeperms.group.perms.add  
-**Description:** 
+**Description:** Adds a permission to the given group
 
 **Command:** `/bungeeperms group <groupname> removeperm <permission> [server [world]]`  
 **Permission:** bungeeperms.group.perms.remove  
-**Description:** 
+**Description:** Remove a permission from the given group.
 
 **Command:** `/bungeeperms group <groupname> has <permission> [server [world]]`  
 **Permission:** bungeeperms.group.perms.has  
-**Description:** 
+**Description:** Checks if the given group has the given permission.
 
 **Command:** `/bungeeperms group <groupname> list`  
 **Permission:** bungeeperms.group.perms.list  
-**Description:** 
+**Description:** Lists the permissions of the given group.
 
 **Command:** `/bungeeperms promote <username> [ladder]`  
 **Permission:** bungeeperms.promote  
-**Description:** 
+**Description:** Promotes the given user to the next rank.
 
 **Command:** `/bungeeperms demote <username> [ladder]`  
 **Permission:** bungeeperms.demote  
-**Description:** 
+**Description:** Demotes the given user to the previous rank.
 
 ## Maintenance Commands
 
 **Command:** `/bungeeperms format`  
 **Permission:** bungeeperms.format  
-**Description:** 
+**Description:** Reformats the permission.yml or MySQL table **BE CAREFUL**
 
 **Command:** `/bungeeperms cleanup`  
 **Permission:** bungeeperms.cleanup  
-**Description:** 
+**Description:** Cleans up the permission.yml or mysql table **!BE VERY CAREFUL! Removes a lot of players from the permissions.yml if configured.**
 
 **Command:** `/bungeeperms backend [yaml|mysql|mysql2]`  
 **Permission:** bungeeperms.backend  
-**Description:** 
+**Description:** Shows the used permissions database (file or mysql table) [or migrates to the given database] **!BE CAREFUL! (MAKE A BACKUP BEFORE EXECUTING)**
 
 **Command:** `/bungeeperms migrate <backend [yaml|mysql|mysql2]|useuuid [true|false]|uuidplayerdb [None,YAML|MySQL]>`  
 **Permission:** bungeeperms.migrate  
-**Description:** 
+**Description:** Does migrations of different data (permissions, uuid) or shows status **!BE CAREFUL! (MAKE A BACKUP BEFORE EXECUTING)**
 
 **Command:** `/bungeeperms uuid <player|uuid> [-rm]`  
 **Permission:** bungeeperms.uuid  
-**Description:** 
+**Description:** Gets the UUID of a player from database (-r: reverse; -m: ask mojang)
