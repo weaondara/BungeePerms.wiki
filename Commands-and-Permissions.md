@@ -28,6 +28,10 @@ bungeeperms user tuxillator info
 [INFO] Effective permissions: 77
 ```
 
+**Command:** `/bungeeperms user <username> delete`  
+**Permission:** bungeeperms.user.delete  
+**Description:** Deletes the user.  
+
 **Command:** `/bungeeperms user <username> addperm <permission> [server [world]]`  
 **Permission:** bungeeperms.user.perms.add  
 **Description:** Adds a permission to the given username. Server and world are optional; if included the permission is only provided for the given world/server.  
