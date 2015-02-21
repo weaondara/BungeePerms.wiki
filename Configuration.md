@@ -3,9 +3,9 @@
 `saveAllUsers: true`  
 `deleteUsersOnCleanup: true`  
 `debug:`  
-`   path: plugins/BungeePerms/debug.log`  
-`   showexceptions: true`  
-`   showlogs: false`  
+    `   path: plugins/BungeePerms/debug.log`  
+    `   showexceptions: true`  
+    `   showlogs: false`  
 `backendtype: MySQL2`  
 `tablePrefix: bungeeperms_`  
 `bungeeperms:`  
