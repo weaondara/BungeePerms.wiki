@@ -1,5 +1,3 @@
-# Groups
-
 ## Properties:
 * Name
 * Inheritances: Groups of which permissions are inherited 
