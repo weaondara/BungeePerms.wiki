@@ -1,6 +1,6 @@
 ## Bungee part:
 
-`saveAllUsers: true
+`saveAllUsers: true  
 deleteUsersOnCleanup: true`  
 `debug:`  
     `path: plugins/BungeePerms/debug.log`  
