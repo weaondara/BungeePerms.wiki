@@ -1,5 +1,3 @@
-# Permission resolving
-
 When a user is checked for a permission the following steps are performed:
 * Bukkit: if allowops is set to true and the player is op all permissions are granted
 * for all groups the player is in (the order of group depends on the rank of the group; weight is ignored)
