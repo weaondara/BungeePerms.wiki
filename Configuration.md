@@ -1,7 +1,7 @@
 ## Bungee part:
 
-`saveAllUsers: true`  
-`deleteUsersOnCleanup: true`  
+`saveAllUsers: true
+deleteUsersOnCleanup: true`  
 `debug:`  
     `path: plugins/BungeePerms/debug.log`  
     `showexceptions: true`  
