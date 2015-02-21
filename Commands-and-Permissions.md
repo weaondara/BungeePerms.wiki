@@ -191,6 +191,13 @@ bp group mod info
 **Command:** `/bungeeperms migrate <backend [yaml|mysql|mysql2]|useuuid [true|false]|uuidplayerdb [None,YAML|MySQL]>`  
 **Permission:** bungeeperms.migrate  
 **Description:** Does migrations of different data (permissions, uuid) or shows status **!BE CAREFUL! (MAKE A BACKUP BEFORE EXECUTING)**
+**Explanation:**
+`/bungeeperms migrate backend`: Shows which backend you are currently using.
+`/bungeeperms migrate backend <yaml|mysql|mysql2>`: Converts your current backend to the new backend.
+`/bungeeperms migrate useuuid`: Shows how players are identified
+`/bungeeperms migrate useuuid <true|false>`: Convert your backend to use UUIDs or not.
+`/bungeeperms migrate uuidplayerdb`: Shows where UUIDs and playernames are saved.
+`/bungeeperms migrate uuidplayerdb <None|YAML|MySQL>`: Converts the database to the given type.
 
 **Command:** `/bungeeperms uuid <player|uuid> [-rm]`  
 **Permission:** bungeeperms.uuid  
