@@ -3,24 +3,24 @@
 `saveAllUsers: true`  
 `deleteUsersOnCleanup: true`  
 `debug:`  
-    `   path: plugins/BungeePerms/debug.log`  
-    `   showexceptions: true`  
-    `   showlogs: false`  
+    `path: plugins/BungeePerms/debug.log`  
+    `showexceptions: true`  
+    `showlogs: false`  
 `backendtype: MySQL2`  
 `tablePrefix: bungeeperms_`  
 `bungeeperms:`  
-`  general:`  
-`    mysqlhost: localhost`  
-`    mysqlport: '3306'`  
-`    mysqldb: database`  
-`    mysqluser: mysqluser`  
-`    mysqlpw: password`  
-`  useUUIDs: true`  
-`  uuidplayerdb: MySQL`  
-`  useregexperms: false`  
-`  uuidfetcher:`  
-`  cooldown: 3000`  
-`  tabcomplete: true`  
+    `general:`  
+        `mysqlhost: localhost`  
+        `mysqlport: '3306'`  
+        `mysqldb: database`  
+        `mysqluser: mysqluser`  
+        `mysqlpw: password`  
+`useUUIDs: true`  
+`uuidplayerdb: MySQL`  
+`useregexperms: false`  
+`uuidfetcher:`  
+    `cooldown: 3000`  
+`tabcomplete: true`  
 
 **saveAllUsers:** Whether all users should be saved or users with non-default groups or extra permissions. (possible values: true, false)  
 **deleteUsersOnCleanup:** Whether users should be deleted during a cleanup. (possible values: true, false)  
