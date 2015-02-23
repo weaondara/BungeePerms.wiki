@@ -171,11 +171,11 @@ bp group mod info
 **Description:** Lists the permissions of the given group.
 
 **Command:** `/bungeeperms promote <username> [ladder]`  
-**Permission:** bungeeperms.promote  
+**Permission:** bungeeperms.promote  and  bungeeperms.promote.\<newgroup\>  
 **Description:** Promotes the given user to the next rank.
 
 **Command:** `/bungeeperms demote <username> [ladder]`  
-**Permission:** bungeeperms.demote  
+**Permission:** bungeeperms.demote  and  bungeeperms.demote.\<newgroup\>  
 **Description:** Demotes the given user to the previous rank.
 
 ## Maintenance Commands
