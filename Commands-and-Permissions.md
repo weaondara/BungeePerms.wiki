@@ -10,15 +10,19 @@ All BungeePerms commands begin with /bungeeperms. You can also use the /bp alias
 **Permission:** bungeeperms.reload  
 **Description:** Reloads the permissions from the database or YAML file.
 
+**Command:** `/bungeeperms debug <true|false>`  
+**Permission:** bungeeperms.debug  
+**Description:** Enables or disables the debug.
+
 ## Managing Users
 
 **Command:** `/bungeeperms users [-c]`  
 **Permission:** bungeeperms.users.list  
 **Description:** Lists all users. Adding -c parameter counts the users instead.
 
-**Command:** `/bungeeperms user <username> info`  
+**Command:** `/bungeeperms user <user> info`  
 **Permission:** bungeeperms.user.info  
-**Description:** Shows information about the given username.  
+**Description:** Shows information about the given user.  
 **Example:**
 ```
 bungeeperms user tuxillator info
@@ -28,58 +32,70 @@ bungeeperms user tuxillator info
 [INFO] Effective permissions: 77
 ```
 
-**Command:** `/bungeeperms user <username> delete`  
+**Command:** `/bungeeperms user <user> delete`  
 **Permission:** bungeeperms.user.delete  
 **Description:** Deletes the user.  
 
-**Command:** `/bungeeperms user <username> addperm <permission> [server [world]]`  
+**Command:** `/bungeeperms user <user> addperm <permission> [server [world]]`  
 **Permission:** bungeeperms.user.perms.add  
-**Description:** Adds a permission to the given username. Server and world are optional; if included the permission is only provided for the given world/server.  
+**Description:** Adds a permission to the given user. Server and world are optional; if included the permission is only provided for the given world/server.  
 **Example:**  
 To give `tuxillator` access to the BungeeCord `/server` command...
 ```
 /bungeeperms user tuxillator addperm bungeecord.command.server
 ```
 
-**Command:** `/bungeeperms user <username> removeperm <permission> [server [world]]`  
+**Command:** `/bungeeperms user <user> removeperm <permission> [server [world]]`  
 **Permission:** bungeeperms.user.perms.remove  
-**Description:** Removes a permission from the given username. Server and world are optional; if included the permission is only removed for the given world/server.  
+**Description:** Removes a permission from the given user. Server and world are optional; if included the permission is only removed for the given world/server.  
 **Example:**  
 To give remove access earlier given to the BungeeCord `/server` command...
 ```
 /bungeeperms user tuxillator addperm bungeecord.command.server
 ```
 
-**Command:** `/bungeeperms user <username> has <permission> [server [world]]`  
+**Command:** `/bungeeperms user <user> has <permission> [server [world]]`  
 **Permission:** bungeeperms.user.perms.has  
 **Description:** Checks if the given user has the given permission. Server and world are optional; if included the permission is only considered for the given world/server.
 
-**Command:** `/bungeeperms user <username> list`  
+**Command:** `/bungeeperms user <user> list`  
 **Permission:** bungeeperms.user.perms.list  
-**Description:** Lists the permissions of the given username. Each permission will have a suffix in brackets identifying how the permissions resolver determined this entry, and for which servers/worlds if applicable.  
+**Description:** Lists the permissions of the given user. Each permission will have a suffix in brackets identifying how the permissions resolver determined this entry, and for which servers/worlds if applicable.  
 **Example:**
 ```
 teleportsigns.use (visitor)
 minecraft.command.gamemode (own | lobby)
 ```
-These rules show the username in question has permission to use TeleportSigns via membership of the `visitor` group. He can also set the gamemode on the `lobby `server via the permission being applied directly to his username.
+These rules show the user in question has permission to use TeleportSigns via membership of the `visitor` group. He can also set the gamemode on the `lobby `server via the permission being applied directly to his user.
 
 ___
-**Command:** `/bungeeperms user <username> addgroup <groupname>`  
+**Command:** `/bungeeperms user <user> addgroup <groupname>`  
 **Permission:** bungeeperms.user.group.add  
-**Description:** Adds the username to the given group. Note the user will automatically have implicit membership to all parent groups.
+**Description:** Adds the user to the given group. Note the user will automatically have implicit membership to all parent groups.
 ___
-**Command:** `/bungeeperms user <username> removegroup <groupname>`  
+**Command:** `/bungeeperms user <user> removegroup <groupname>`  
 **Permission:** bungeeperms.user.group.remove  
-**Description:** Removes the username from the given group.
+**Description:** Removes the user from the given group.
 ___
-**Command:** `/bungeeperms user <username> setgroup <groupname>`  
+**Command:** `/bungeeperms user <user> setgroup <groupname>`  
 **Permission:** bungeeperms.user.group.set  
 **Description:** Sets the given group as the main group for the given user. **TODO** fill out what "main group" is along with use-case.
 
-**Command:** `/bungeeperms user <username> groups`  
+**Command:** `/bungeeperms user <user> groups`  
 **Permission:** bungeeperms.user.groups  
-**Description:** Lists the groups the given username is in.
+**Description:** Lists the groups the given user is in.
+
+**Command:** `/bungeeperms user <user> display <displayname> [server [world]]`  
+**Permission:** bungeeperms.user.user  
+**Description:** Sets the display name for the given user
+
+**Command:** `/bungeeperms user <user> prefix <prefix> [server [world]]`  
+**Permission:** bungeeperms.user.prefix  
+**Description:** Sets the prefix for the given user
+
+**Command:** `/bungeeperms user <user> suffix <suffix> [server [world]]`  
+**Permission:** bungeeperms.user.suffix  
+**Description:** Sets the suffix for the given user
 
 ## Managing Groups
 
