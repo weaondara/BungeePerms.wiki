@@ -4,7 +4,7 @@ In BungeePerms 3.0 many things changed. BungeePerms has some common config and s
 
 ## Common config options
 `useUUIDs`  
-Descripton: Whether or not players are identified by their UUID.
+Descripton: Whether or not players are identified by their UUID.  
 Type: boolean  
 Possible values: true, false  
 Default value: false  
@@ -27,64 +27,64 @@ Descripton: The kind of database in which permissions are stored.
 Type: special  
 Possible values: YAML, MySQL, MySQL2  
 Default value: YAML  
-Recommented: MySQL2 (better performance, less RAM usage, multi server compatible)
-Deprecated: MySQL (bad table layout, RAM usage)
+Recommented: MySQL2 (better performance, less RAM usage, multi server compatible)  
+Deprecated: MySQL (bad table layout, RAM usage)  
 
 `uuidplayerdb`  
-Descripton: The kind of database in which usernames and their UUID are stored.  
+Descripton: The kind of database in which user names and their UUID are stored.  
 Type: special  
 Possible values: None, YAML, MySQL  
 Default value: None  
-Note: only used when `useUUIDs: true`
+Note: only used when `useUUIDs: true`  
 
 `tablePrefix`  
 Descripton: Wether or not the `group.<groupname>` is added to groups.  
 Type: string  
-Possible values: a string without spaces
+Possible values: a string without spaces  
 Default value: bungeeperms_  
 Note: only used when `backendtype` or `uuidplayerdb` are some type of MySQL  
 
 `uuidfetcher.cooldown`  
-Descripton: The time in milliseconds the uuid fetcher waits between requests to Mojang during useuuid-migration to avoid a too-many-requests response (429).
+Descripton: The time in milliseconds the uuid fetcher waits between requests to Mojang during useuuid-migration to avoid a too-many-requests response (429).  
 Type: integer  
-Possible values: 0-2.147 billion (approx.)
+Possible values: 0-2.147 billion (approx.)  
 Default value: 3000  
 
 `saveAllUsers`  
-Descripton: Whether or not all users are saved in the permissions database even if they are in default groups only.  This includes user prefixes, suffixes, display names and user permissions.
+Descripton: Whether or not all users are saved in the permissions database even if they are in default groups only.  This includes user prefixes, suffixes, display names and user permissions.  
 Type: boolean  
 Possible values: true, false  
 Default value: true  
 
 `deleteUsersOnCleanup`  
-Descripton: Whether or not users are deleted during the cleanup command. This option only allows deleting of trivial users (all groups are default, no user prefixes, suffixes and display names, no user permissions)
+Descripton: Whether or not users are deleted during the cleanup command. This option only allows deleting of trivial users (all groups are default, no user prefixes, suffixes and display names, no user permissions)  
 Type: boolean  
 Possible values: true, false  
 Default value: false  
 
 `notifyPromote`  
-Descripton: Whether or not users recieve a promote message.
+Descripton: Whether or not users recieve a promote message.  
 Type: boolean  
 Possible values: true, false  
 Default value: false  
 
 `notifyDemote`  
-Descripton: Whether or not users recieve a demote message.
+Descripton: Whether or not users recieve a demote message.  
 Type: boolean  
 Possible values: true, false  
 Default value: false  
 
 `tabComplete`  
-Descripton: Whether or not BungeePerms should complete user names on tabbing.
+Descripton: Whether or not BungeePerms should complete user names on tabbing.  
 Type: boolean  
 Possible values: true, false  
 Default value: false  
 
 `locale`  
-Descripton: Which language BungeePerms should use.
+Descripton: Which language BungeePerms should use.  
 Type: locale  
-Possible values: all valid locale descriptors
-Default value: en-GB
+Possible values: all valid locale descriptors  
+Default value: en-GB  
 Currently supported languages: en-GB  
 
 ## BungeeCord only  
