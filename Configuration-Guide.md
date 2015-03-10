@@ -88,12 +88,44 @@ Default value: en-GB
 Currently supported languages: en-GB  
 
 ## BungeeCord only  
-todo add them here  
+
+`networktype`  
+Descripton: Determines the type of the BungeePerms network. `Global` assumes all servers register in your BungeeCord remain the your BungeePerms network. `ServerDependend` limits the BungeePerms network to the servers register at `networkservers`. `Standalone` limits the network to BungeeCord only.
+Type: special  
+Possible values: Global, ServerDependend, Standalone  
+Default value: Global  
+
+`networkservers`  
+Descripton: Defines which servers are in the BungeePerms network. This option is only recongnized if `networktype: ServerDependend`.  
+Type: list or string  
+Possible values: list of servers in your BungeeCord config  
+Default value: [lobby] or []; depends
 
 
 ## Spigot only  
-todo add them here  
+`servername`  
+Descripton: Tells BungeePerms which server it's running on.  
+Type: string  
+Possible values: the name of the server (should match witch that in you BungeeCord config)  
+Default value: servername  
 
+`allowops`  
+Descripton: Whether ops have permissions or are ignored.  
+Type: string  
+Possible values: true, false  
+Default value: false  
+
+`superpermscompat`  
+Descripton: Whether or not superperms compatibility is enabled.  
+Type: boolean  
+Possible values: true, false  
+Default value: false  
+
+`standalone`  
+Descripton: Whether or not this server runs its own BungeePerms network  
+Type: boolean  
+Possible values: true, false  
+Default value: false  
 
 
 # until v2.6
