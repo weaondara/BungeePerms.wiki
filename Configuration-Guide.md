@@ -87,6 +87,18 @@ Possible values: all valid locale descriptors
 Default value: en-GB  
 Currently supported languages: en-GB  
 
+`cleanup.interval`  
+Descripton: The interval for user cache cleanups in seconds.
+Type: integer  
+Possible values: 0-2.147 billion (approx.)  
+Default value: 1800  
+
+`cleanup.threshold`  
+Descripton: The threshold how long a user object may remain in memory if the user is offline (in seconds). Useful if you develop a plugin (e.g. reset plugin an you need the user objects).
+Type: integer  
+Possible values: 0-2.147 billion (approx.)  
+Default value: 600  
+
 ## BungeeCord only  
 
 `networktype`  
