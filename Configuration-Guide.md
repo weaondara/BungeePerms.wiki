@@ -88,13 +88,13 @@ Default value: en-GB
 Currently supported languages: en-GB  
 
 `cleanup.interval`  
-Descripton: The interval for user cache cleanups in seconds.
+Descripton: The interval for user cache cleanups in seconds.  
 Type: integer  
 Possible values: 0-2.147 billion (approx.)  
 Default value: 1800  
 
 `cleanup.threshold`  
-Descripton: The threshold how long a user object may remain in memory if the user is offline (in seconds). Useful if you develop a plugin (e.g. reset plugin an you need the user objects).
+Descripton: The threshold how long a user object may remain in memory if the user is offline (in seconds). Useful if you develop a plugin (e.g. reset plugin an you need the user objects).  
 Type: integer  
 Possible values: 0-2.147 billion (approx.)  
 Default value: 600  
@@ -102,7 +102,7 @@ Default value: 600
 ## BungeeCord only  
 
 `networktype`  
-Descripton: Determines the type of the BungeePerms network. `Global` assumes all servers register in your BungeeCord remain the your BungeePerms network. `ServerDependend` limits the BungeePerms network to the servers register at `networkservers`. `Standalone` limits the network to BungeeCord only.
+Descripton: Determines the type of the BungeePerms network. `Global` assumes all servers register in your BungeeCord remain the your BungeePerms network. `ServerDependend` limits the BungeePerms network to the servers register at `networkservers`. `Standalone` limits the network to BungeeCord only.  
 Type: special  
 Possible values: Global, ServerDependend, Standalone  
 Default value: Global  
