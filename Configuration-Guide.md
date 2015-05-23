@@ -87,6 +87,30 @@ Possible values: all valid locale descriptors
 Default value: en-GB  
 Currently supported languages: en-GB  
 
+`terminate.prefix.reset`  
+Descripton: Whether or not the reset color code should be appended to a user's prefix.  
+Type: boolean  
+Possible values: true, false  
+Default value: true  
+
+`terminate.suffix.reset`  
+Descripton: Whether or not the reset color code should be appended to a user's suffix.  
+Type: boolean  
+Possible values: true, false  
+Default value: true  
+
+`terminate.prefix.space`  
+Descripton: Whether or not a space should be appended to a user's prefix.  
+Type: boolean  
+Possible values: true, false  
+Default value: true  
+
+`terminate.suffix.space`  
+Descripton: Whether or not a space should be appended to a user's suffix.  
+Type: boolean  
+Possible values: true, false  
+Default value: true  
+
 `cleanup.interval`  
 Descripton: The interval for user cache cleanups in seconds.  
 Type: integer  
