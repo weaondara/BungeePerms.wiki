@@ -123,6 +123,12 @@ Type: integer
 Possible values: 0-2.147 billion (approx.)  
 Default value: 600  
 
+`async-commands`  
+Descripton: Whether or not command are run async to the server.  
+Type: boolean  
+Possible values: true, false  
+Default value: true  
+
 ## BungeeCord only  
 
 `networktype`  
