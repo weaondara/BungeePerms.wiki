@@ -152,7 +152,7 @@ Possible values: the name of the server (should match witch that in you BungeeCo
 Default value: servername  
 
 `allowops`  
-Descripton: Whether ops have permissions or are ignored.  
+Descripton: Whether ops have op-default permissions or are ignored.  
 Type: string  
 Possible values: true, false  
 Default value: false  
