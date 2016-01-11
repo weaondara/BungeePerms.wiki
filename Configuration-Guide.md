@@ -148,7 +148,7 @@ Default value: [lobby] or []; depends
 `servername`  
 Descripton: Tells BungeePerms which server it's running on.  
 Type: string  
-Possible values: the name of the server (should match witch that in you BungeeCord config)  
+Possible values: the name of the server (should match the server name in you BungeeCord config)  
 Default value: servername  
 
 `allowops`  
