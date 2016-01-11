@@ -155,7 +155,7 @@ Default value: servername
 Descripton: Whether ops have op-default permissions or are ignored.  
 Type: string  
 Possible values: true, false  
-Default value: false  
+Default value: true  
 
 `superpermscompat`  
 Descripton: Whether or not superperms compatibility is enabled.  
