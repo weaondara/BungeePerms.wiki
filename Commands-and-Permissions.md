@@ -6,10 +6,12 @@ All BungeePerms commands begin with /bungeeperms. You can also use the /bp alias
 **Permission:** bungeeperms.help  
 **Description:** Shows help on BungeePerms commands.
 
+___
 **Command:** `/bungeeperms reload`  
 **Permission:** bungeeperms.reload  
 **Description:** Reloads the permissions from the database or YAML file.
 
+___
 **Command:** `/bungeeperms debug <true|false>`  
 **Permission:** bungeeperms.debug  
 **Description:** Enables or disables the debug.
@@ -20,6 +22,7 @@ All BungeePerms commands begin with /bungeeperms. You can also use the /bp alias
 **Permission:** bungeeperms.users.list  
 **Description:** Lists all users. Adding -c parameter counts the users instead.
 
+___
 **Command:** `/bungeeperms user <user> info`  
 **Permission:** bungeeperms.user.info  
 **Description:** Shows information about the given user.  
@@ -32,10 +35,12 @@ bungeeperms user tuxillator info
 [INFO] Effective permissions: 77
 ```
 
+___
 **Command:** `/bungeeperms user <user> delete`  
 **Permission:** bungeeperms.user.delete  
 **Description:** Deletes the user.  
 
+___
 **Command:** `/bungeeperms user <user> addperm <permission> [server [world]]`  
 **Permission:** bungeeperms.user.perms.add  
 **Description:** Adds a permission to the given user. Server and world are optional; if included the permission is only provided for the given world/server.  
@@ -45,6 +50,7 @@ To give `tuxillator` access to the BungeeCord `/server` command...
 /bungeeperms user tuxillator addperm bungeecord.command.server
 ```
 
+___
 **Command:** `/bungeeperms user <user> removeperm <permission> [server [world]]`  
 **Permission:** bungeeperms.user.perms.remove  
 **Description:** Removes a permission from the given user. Server and world are optional; if included the permission is only removed for the given world/server.  
@@ -54,10 +60,12 @@ To give remove access earlier given to the BungeeCord `/server` command...
 /bungeeperms user tuxillator addperm bungeecord.command.server
 ```
 
+___
 **Command:** `/bungeeperms user <user> has <permission> [server [world]]`  
 **Permission:** bungeeperms.user.perms.has  
 **Description:** Checks if the given user has the given permission. Server and world are optional; if included the permission is only considered for the given world/server.
 
+___
 **Command:** `/bungeeperms user <user> list`  
 **Permission:** bungeeperms.user.perms.list  
 **Description:** Lists the permissions of the given user. Each permission will have a suffix in brackets identifying how the permissions resolver determined this entry, and for which servers/worlds if applicable.  
@@ -66,33 +74,39 @@ To give remove access earlier given to the BungeeCord `/server` command...
 teleportsigns.use (visitor)
 minecraft.command.gamemode (own | lobby)
 ```
-These rules show the user in question has permission to use TeleportSigns via membership of the `visitor` group. He can also set the gamemode on the `lobby `server via the permission being applied directly to his user.
+These rules show the user in question has permission to use TeleportSigns via membership of the `visitor` group. He can also set the gamemode on the `lobby ` server via the permission being applied directly to his user.
 
 ___
 **Command:** `/bungeeperms user <user> addgroup <groupname>`  
 **Permission:** bungeeperms.user.group.add  
 **Description:** Adds the user to the given group. Note the user will automatically have implicit membership to all parent groups.
+
 ___
 **Command:** `/bungeeperms user <user> removegroup <groupname>`  
 **Permission:** bungeeperms.user.group.remove  
 **Description:** Removes the user from the given group.
+
 ___
 **Command:** `/bungeeperms user <user> setgroup <groupname>`  
 **Permission:** bungeeperms.user.group.set  
 **Description:** Sets the given group as the main group for the given user. **TODO** fill out what "main group" is along with use-case.
 
+___
 **Command:** `/bungeeperms user <user> groups`  
 **Permission:** bungeeperms.user.groups  
 **Description:** Lists the groups the given user is in.
 
+___
 **Command:** `/bungeeperms user <user> display <displayname> [server [world]]`  
 **Permission:** bungeeperms.user.user  
 **Description:** Sets the display name for the given user
 
+___
 **Command:** `/bungeeperms user <user> prefix <prefix> [server [world]]`  
 **Permission:** bungeeperms.user.prefix  
 **Description:** Sets the prefix for the given user
 
+___
 **Command:** `/bungeeperms user <user> suffix <suffix> [server [world]]`  
 **Permission:** bungeeperms.user.suffix  
 **Description:** Sets the suffix for the given user
@@ -103,6 +117,7 @@ ___
 **Permission:** bungeeperms.groups  
 **Description:** Lists all groups.
 
+___
 **Command:** `/bungeeperms group <groupname> info`  
 **Permission:** bungeeperms.group.info  
 **Description:** Shows information about the given group.
@@ -122,74 +137,92 @@ bp group mod info
 [INFO] Suffix: (none)
 ```
 
+___
 **Command:** `/bungeeperms group <groupname> users [-c]`  
 **Permission:** bungeeperms.group.users  
 **Description:** Lists the usernames in the given group. Adding -c parameter counts the number of members instead.
 
+___
 **Command:** `/bungeeperms group <groupname> create`  
 **Permission:** bungeeperms.group.create  
 **Description:** Create the given group
 
+___
 **Command:** `/bungeeperms group <groupname> delete`  
 **Permission:** bungeeperms.group.delete  
 **Description:** Delete the given group
 
+___
 **Command:** `/bungeeperms group <groupname> addinherit <group>`  
 **Permission:** bungeeperms.group.inheritances.add  
 **Description:** Adds a inheritance to the given group
 
+___
 **Command:** `/bungeeperms group <groupname> removeinherit <group>`  
 **Permission:** bungeeperms.group.inheritances.remove  
 **Description:** Remove a inheritance from the given group
 
+___
 **Command:** `/bungeeperms group <groupname> rank <new rank>`  
 **Permission:** bungeeperms.group.rank  
 **Description:** Sets the rank for the given group
 
+___
 **Command:** `/bungeeperms group <groupname> weight <new weight>`  
 **Permission:** bungeeperms.group.weight  
 **Description:** Sets the weight for the given group
 
+___
 **Command:** `/bungeeperms group <groupname> ladder <new ladder>`  
 **Permission:** bungeeperms.group.ladder  
 **Description:** Sets the ladder for the given group
 
+___
 **Command:** `/bungeeperms group <groupname> default <true|false>`  
 **Permission:** bungeeperms.group.default  
 **Description:** Determines whether the given group is a default group or not
 
+___
 **Command:** `/bungeeperms group <groupname> display <displayname> [server [world]]`  
 **Permission:** bungeeperms.group.display  
 **Description:** Sets the display name for the given group
 
+___
 **Command:** `/bungeeperms group <groupname> prefix <prefix> [server [world]]`  
 **Permission:** bungeeperms.group.prefix  
 **Description:** Sets the prefix for the given group
 
+___
 **Command:** `/bungeeperms group <groupname> suffix <suffix> [server [world]]`  
 **Permission:** bungeeperms.group.suffix  
 **Description:** Sets the suffix for the given group
 
+___
 **Command:** `/bungeeperms group <groupname> addperm <permission> [server [world]]`  
 **Permission:** bungeeperms.group.perms.add  
 **Description:** Adds a permission to the given group
 
+___
 **Command:** `/bungeeperms group <groupname> removeperm <permission> [server [world]]`  
 **Permission:** bungeeperms.group.perms.remove  
 **Description:** Remove a permission from the given group.
 
+___
 **Command:** `/bungeeperms group <groupname> has <permission> [server [world]]`  
 **Permission:** bungeeperms.group.perms.has  
 **Description:** Checks if the given group has the given permission.
 
+___
 **Command:** `/bungeeperms group <groupname> list`  
 **Permission:** bungeeperms.group.perms.list  
 **Description:** Lists the permissions of the given group.
 
+___
 **Command:** `/bungeeperms promote <username> [ladder]`  
 **Permission:** bungeeperms.promote  and  bungeeperms.promote.\<newgroup\>  
 **Description:** Promotes the given user to the next rank.
 
+___
 **Command:** `/bungeeperms demote <username> [ladder]`  
 **Permission:** bungeeperms.demote  and  bungeeperms.demote.\<newgroup\>  
 **Description:** Demotes the given user to the previous rank.
@@ -200,14 +233,17 @@ bp group mod info
 **Permission:** bungeeperms.format  
 **Description:** Reformats the permission.yml or MySQL table **BE CAREFUL**
 
+___
 **Command:** `/bungeeperms cleanup`  
 **Permission:** bungeeperms.cleanup  
 **Description:** Cleans up the permission.yml or mysql table **!BE VERY CAREFUL! Removes a lot of players from the permissions.yml if configured.**
 
+___
 **Command:** `/bungeeperms backend [yaml|mysql|mysql2]`  
 **Permission:** bungeeperms.backend  
 **Description:** Shows the used permissions database (file or mysql table) [or migrates to the given database] **!BE CAREFUL! (MAKE A BACKUP BEFORE EXECUTING)**
 
+___
 **Command:** `/bungeeperms migrate <backend [yaml|mysql|mysql2]|useuuid [true|false]|uuidplayerdb [None,YAML|MySQL]>`  
 **Permission:** bungeeperms.migrate  
 **Description:** Does migrations of different data (permissions, uuid) or shows status **!BE CAREFUL! (MAKE A BACKUP BEFORE EXECUTING)**  
@@ -219,6 +255,7 @@ bp group mod info
 `/bungeeperms migrate uuidplayerdb`: Shows where UUIDs and playernames are saved.  
 `/bungeeperms migrate uuidplayerdb <None|YAML|MySQL>`: Converts the database to the given type.  
 
+___
 **Command:** `/bungeeperms uuid <player|uuid> [-rm]`  
 **Permission:** bungeeperms.uuid  
 **Description:** Gets the UUID of a player from database (-r: reverse; -m: ask mojang)
