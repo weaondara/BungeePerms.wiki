@@ -89,7 +89,7 @@ ___
 ___
 **Command:** `/bungeeperms user <user> setgroup <groupname>`  
 **Permission:** bungeeperms.user.group.set  
-**Description:** Sets the given group as the main group for the given user. **TODO** fill out what "main group" is along with use-case.
+**Description:** Removes the user from all groups which are in the same ladder as the given group and add the user to given group.
 
 ___
 **Command:** `/bungeeperms user <user> groups`  
