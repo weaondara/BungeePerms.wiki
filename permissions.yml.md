@@ -48,3 +48,5 @@ groups:
 ## User nodes
 - groups: the groups the player is in.
 - permissions: the extra permissions of the user
+\
+lmao
