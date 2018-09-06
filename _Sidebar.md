@@ -1,3 +1,8 @@
-HEY!
-Add me on github! 
-xoxo
+[Home](https://github.com/weaondara/BungeePerms/wiki)
+[BungeePerms Home](https://github.com/weaondara/BungeePerms/wiki/BungeePerms-Home)
+[FAQ](https://github.com/weaondara/BungeePerms/wiki/FAQ)
+[Commands & Permissions](https://github.com/weaondara/BungeePerms/wiki/Commands-and-Permissions)
+[Configuration Guide](https://github.com/weaondara/BungeePerms/wiki/Configuration-Guide)
+[Groups](https://github.com/weaondara/BungeePerms/wiki/Groups)
+[Permission Resolving](https://github.com/weaondara/BungeePerms/wiki/Permission-resolving)
+[Permissions.yml](https://github.com/weaondara/BungeePerms/wiki/permissions.yml)
