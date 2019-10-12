@@ -52,45 +52,45 @@ First a full Config file, for a BungeeCord Server and for a Spigot Server. After
 ## General options
 
 ### backend  
-`type:` the backend for the permissions. Available options: `YAML`,`MYSQL`  
-`useuuids:` should BP use UUIDs to recognize users? Available options: `true`,`false`  
-`saveAllUsers: ` should BP save all Users, even users who have default ranks/permissions? Available options: `true`,`false`  
-`deleteUsersOnCleanup: ` should Users with default ranks and permissions be deleted when using the cleanup command? Available options: `true`,`false`  
-`uuidfetchercooldown: ` this is the cooldown needed when asking Mojang for UUIDS. You don't need to change that.  
+`type:` the backend for the permissions. Available options:`YAML`,`MYSQL`  
+`useuuids:` should BP use UUIDs to recognize users? Available options:`true`,`false`  
+`saveAllUsers:` should BP save all Users, even users who have default ranks/permissions? Available options:`true`,`false`  
+`deleteUsersOnCleanup:` should Users with default ranks and permissions be deleted when using the cleanup command? Available options:`true`,`false`  
+`uuidfetchercooldown:` this is the cooldown needed when asking Mojang for UUIDS. You don't need to change that.  
 ### mysql  
-`user: ` your MySQL-Username  
-`password: ` the password for the MySQL-Username  
-`tableprefix: ` The prefix of the BungeePerms tables. For example bungeeperms_permissions  
-`url: ` The connection url that bungeeperms uses. In most cases you don't have to change anything, if your database runs on the same machine as your server. Otherwise, change `localhost:3306` to the url to your database, for example `cutiepie.at:3306`  
+`user:` your MySQL-Username  
+`password:` the password for the MySQL-Username  
+`tableprefix:` The prefix of the BungeePerms tables. For example bungeeperms_permissions  
+`url:` The connection url that bungeeperms uses. In most cases you don't have to change anything, if your database runs on the same machine as your server. Otherwise, change `localhost:3306` to the url to your database, for example `cutiepie.at:3306`  
 ### debug  
-`path: ` the path where the Debug-File should be written. Uses your server directory as home.  
-`showexceptions: ` should BP show exceptions in the console? Available options: `true`,`false`  
-`showlogs: ` should BP show debug messages in the console? Available options: `true`,`false`  
+`path:` the path where the Debug-File should be written. Uses your server directory as home.  
+`showexceptions:` should BP show exceptions in the console? Available options:`true`,`false`  
+`showlogs:` should BP show debug messages in the console? Available options:`true`,`false`  
 ### permissions
-`useregexperms: ` should BP use regular expressions for Permission resolving? Available options: `true`,`false`  
-`grouppermission: ` should every group receive the permission "group.groupname" automatically? Available options: `true`,`false`  
-`resolvingmode: ` how should BP resolve the permissions? Available options: `SEQUENTIAL`,`BESTMATCH`. SEQUENTIAL will check every permission sequentially, BESTMATCH tries to find the best match for the permission. Best-Match is still experimental.  
-`servername: ` Spigot only - the name of the server (has to be the same name as defined in the BungeeCord configuration!  
-`allowops: ` Spigot only - should server operators have default OP permissions or should OPs be ignored? Available options: `true`,`false`  
-`superpermscompat: ` Spigot only - should BP integrate in SuperPerms? Available options: `true`,`false`  
+`useregexperms:` should BP use regular expressions for Permission resolving? Available options:`true`,`false`  
+`grouppermission:` should every group receive the permission "group.groupname" automatically? Available options:`true`,`false`  
+`resolvingmode:` how should BP resolve the permissions? Available options:`SEQUENTIAL`,`BESTMATCH`. SEQUENTIAL will check every permission sequentially, BESTMATCH tries to find the best match for the permission. Best-Match is still experimental.  
+`servername:` Spigot only - the name of the server (has to be the same name as defined in the BungeeCord configuration!  
+`allowops:` Spigot only - should server operators have default OP permissions or should OPs be ignored? Available options:`true`,`false`  
+`superpermscompat:` Spigot only - should BP integrate in SuperPerms? Available options:`true`,`false`  
 ### ingame  
-`notify.promote: ` should Users be notified on promotion? Available options: `true`,`false`  
-`notify.demote: ` should Users be notified on demotion? Available options: `true`,`false`  
-`tabcomplete: ` enables tab completion for usernames. Available options: `true`,`false`  
-`terminate.prefix.reset: ` should BP reset the color/font after the prefix? Available options: `true`,`false`  
-`terminate.prefix.space: ` should BP add a space character after the prefix? Available options: `true`,`false`  
-`terminate.suffix.reset: ` should BP reset the color/font after the suffix? Available options: `true`,`false`  
-`terminate.suffix.reset: ` should BP add a space character after the suffix? Available options: `true`,`false`  
+`notify.promote:` should Users be notified on promotion? Available options:`true`,`false`  
+`notify.demote:` should Users be notified on demotion? Available options:`true`,`false`  
+`tabcomplete:` enables tab completion for usernames. Available options:`true`,`false`  
+`terminate.prefix.reset:` should BP reset the color/font after the prefix? Available options:`true`,`false`  
+`terminate.prefix.space:` should BP add a space character after the prefix? Available options:`true`,`false`  
+`terminate.suffix.reset:` should BP reset the color/font after the suffix? Available options:`true`,`false`  
+`terminate.suffix.reset:` should BP add a space character after the suffix? Available options:`true`,`false`  
 ### offlinecleanup  
-`interval: ` How often, in seconds, should cached offline players be unloaded.  
-`threshold: ` How long should BP wait, in second, until an offline player becomes available for cleanup.  
+`interval:` How often, in seconds, should cached offline players be unloaded.  
+`threshold:` How long should BP wait, in second, until an offline player becomes available for cleanup.  
 ### misc  
-`async-commands: ` should BP commands run async? Available options: `true`,`false`  
-`locale: ` change the language of BP  
+`async-commands:` should BP commands run async? Available options:`true`,`false`  
+`locale:` change the language of BP  
 ### network  
-`standalone: ` Spigot only - Whether or not this server runs its own BungeePerms network. Available options: `true`,`false`   
-`type: ` BungeeCord only - Determines the type of the BungeePerms network. `Global` assumes all servers registered in your BungeeCord config remain in your BungeePerms network. `ServerDependend` limits the BungeePerms network to the servers registered at `networkservers`. `ServerDependendBlacklist` work like the `ServerDependend` but excludes the servers in `networkservers`. `Standalone` limits the network to BungeeCord only.   
-`servers: ` BungeeCord only - Defines which servers are included in/excluded from the BungeePerms network. This option is only recongnized if `networktype: ServerDependend` or `networktype: ServerDependendBlacklist`.  
+`standalone:` Spigot only - Whether or not this server runs its own BungeePerms network. Available options:`true`,`false`   
+`type:` BungeeCord only - Determines the type of the BungeePerms network. `Global` assumes all servers registered in your BungeeCord config remain in your BungeePerms network. `ServerDependend` limits the BungeePerms network to the servers registered at `networkservers`. `ServerDependendBlacklist` work like the `ServerDependend` but excludes the servers in `networkservers`. `Standalone` limits the network to BungeeCord only.   
+`servers:` BungeeCord only - Defines which servers are included in/excluded from the BungeePerms network. This option is only recongnized if `networktype: ServerDependend` or `networktype: ServerDependendBlacklist`.  
 
 
 
