@@ -16,3 +16,8 @@ Set your mysql credentials in all your BP configs. Then type `bp migrate backend
 
 **Q:** The prefixes don't show up.  
 **A:** On Bukkit/Spigot you need a Vault compatible chat plugin or you use EssentialsChat. On Bungeecord the chat plugin has to explicitly support BP.
+
+***
+
+**Q:** Permissions are working on Spigot but not on BungeeCord or vice versa.
+**A:** Most likely you forgot to set `bungeecord` to `true` in your spigot config.
