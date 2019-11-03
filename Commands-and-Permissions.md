@@ -16,6 +16,11 @@ ___
 **Permission:** bungeeperms.debug  
 **Description:** Enables or disables the debug.
 
+___
+**Command:** `/bungeeperms overview`  
+**Permission:** bungeeperms.overview  
+**Description:** Shows a compact overview of all groups.
+
 ## Managing Users
 
 **Command:** `/bungeeperms users [-c]`  
@@ -23,7 +28,7 @@ ___
 **Description:** Lists all users. Adding -c parameter counts the users instead.
 
 ___
-**Command:** `/bungeeperms user <user> info`  
+**Command:** `/bungeeperms user <user> info [server [world]]`  
 **Permission:** bungeeperms.user.info  
 **Description:** Shows information about the given user.  
 **Example:**
@@ -51,6 +56,16 @@ To give `tuxillator` access to the BungeeCord `/server` command...
 ```
 
 ___
+**Command:** `/bungeeperms user <user> addtimedperm <perm> <duration> [server [world]]`  
+**Permission:** bungeeperms.user.perms.add  
+**Description:** Adds a permission to the given user. The permission is revoked after duration has run out. Duration uses the format `1d1h1m1s`. Server and world are optional; if included the permission is only provided for the given world/server.  
+**Example:**  
+To give `tuxillator` access to the BungeeCord `/server` command for 1 day ...
+```
+/bungeeperms user tuxillator addtimedperm bungeecord.command.server 1d
+```
+
+___
 **Command:** `/bungeeperms user <user> removeperm <permission> [server [world]]`  
 **Permission:** bungeeperms.user.perms.remove  
 **Description:** Removes a permission from the given user. Server and world are optional; if included the permission is only removed for the given world/server.  
@@ -61,30 +76,70 @@ To give remove access earlier given to the BungeeCord `/server` command...
 ```
 
 ___
+**Command:** `/bungeeperms user <user> removetimedperm <permission> [server [world]]`  
+**Permission:** bungeeperms.user.perms.remove  
+**Description:** Removes a timed permission from the given user. Server and world are optional; if included the permission is only removed for the given world/server.  
+**Example:**  
+To give remove access earlier given to the BungeeCord `/server` command...
+```
+/bungeeperms user tuxillator removetimedperm bungeecord.command.server
+```
+
+___
 **Command:** `/bungeeperms user <user> has <permission> [server [world]]`  
 **Permission:** bungeeperms.user.perms.has  
 **Description:** Checks if the given user has the given permission. Server and world are optional; if included the permission is only considered for the given world/server.
 
 ___
-**Command:** `/bungeeperms user <user> list`  
+**Command:** `/bungeeperms user <user> list [server [world]]`  
 **Permission:** bungeeperms.user.perms.list  
-**Description:** Lists the permissions of the given user. Each permission will have a suffix in brackets identifying how the permissions resolver determined this entry, and for which servers/worlds if applicable.  
+**Description:** Lists the permissions of the given user. Each permission will have a suffix in brackets identifying how the permissions resolver determined this entry, and for which servers/worlds if applicable. 
+Server and world are optional; if included the permissions for the given world/server are included in the list. 
 **Example:**
+```
+/bungeeperms user tuxillator listonly lobby
+```
+yields
 ```
 teleportsigns.use (visitor)
 minecraft.command.gamemode (own | lobby)
 ```
-These rules show the user in question has permission to use TeleportSigns via membership of the `visitor` group. He can also set the gamemode on the `lobby ` server via the permission being applied directly to his user.
+These rules show the user in question has permission to use TeleportSigns via membership of the `visitor` group. He can also set the gamemode on the `lobby` server via the permission being applied directly to this user.
+
+___
+**Command:** `/bungeeperms user <user> listonly [server [world]]`  
+**Permission:** bungeeperms.user.perms.list  
+**Description:** Lists the permissions of the given user. Each permission will have a suffix in brackets identifying how the permissions resolver determined this entry, and for which servers/worlds if applicable. 
+Server and world are optional; if included only the permissions for the given world/server are included in the list. 
+**Example:**
+```
+/bungeeperms user tuxillator listonly lobby
+```
+yields
+```
+minecraft.command.gamemode (own | lobby)
+```
+These rules show the user in question has permission to use TeleportSigns via membership of the `visitor` group. He can also set the gamemode on the `lobby` server via the permission being applied directly to this user.
 
 ___
 **Command:** `/bungeeperms user <user> addgroup <groupname>`  
 **Permission:** bungeeperms.user.group.add  
-**Description:** Adds the user to the given group. Note the user will automatically have implicit membership to all parent groups.
+**Description:** Adds the user to the given group. Note the user will automatically have implicit membership to all inherited groups.
+
+___
+**Command:** `/bungeeperms user <user> addtimedgroup <groupname> <duration>`  
+**Permission:** bungeeperms.user.group.add  
+**Description:** Adds the user to the given group. The group is revoked after duration has run out. Duration uses the format `1d1h1m1s`. Note the user will automatically have implicit membership to all inherited groups.
 
 ___
 **Command:** `/bungeeperms user <user> removegroup <groupname>`  
 **Permission:** bungeeperms.user.group.remove  
 **Description:** Removes the user from the given group.
+
+___
+**Command:** `/bungeeperms user <user> removetimedgroup <groupname>`  
+**Permission:** bungeeperms.user.group.remove  
+**Description:** Removes the user from the given timed group.
 
 ___
 **Command:** `/bungeeperms user <user> setgroup <groupname>`  
@@ -118,7 +173,7 @@ ___
 **Description:** Lists all groups.
 
 ___
-**Command:** `/bungeeperms group <groupname> info`  
+**Command:** `/bungeeperms group <groupname> info [server [world]]`  
 **Permission:** bungeeperms.group.info  
 **Description:** Shows information about the given group.
 **Example:**  
@@ -158,9 +213,19 @@ ___
 **Description:** Adds a inheritance to the given group
 
 ___
+**Command:** `/bungeeperms group <groupname> addtimedinherit <group> <duration>`  
+**Permission:** bungeeperms.group.inheritances.add  
+**Description:** Adds a timed inheritance to the given group. The inheritance is removed after duration has run out. Duration uses the format `1d1h1m1s`.
+
+___
 **Command:** `/bungeeperms group <groupname> removeinherit <group>`  
 **Permission:** bungeeperms.group.inheritances.remove  
 **Description:** Remove a inheritance from the given group
+
+___
+**Command:** `/bungeeperms group <groupname> removetimedinherit <group>`  
+**Permission:** bungeeperms.group.inheritances.remove  
+**Description:** Remove a timed inheritance from the given group
 
 ___
 **Command:** `/bungeeperms group <groupname> rank <new rank>`  
@@ -203,9 +268,19 @@ ___
 **Description:** Adds a permission to the given group
 
 ___
+**Command:** `/bungeeperms group <groupname> addtimedperm <permission> <duration> [server [world]]`  
+**Permission:** bungeeperms.group.perms.add  
+**Description:** Adds a permission to the given group. The permission is revoked after duration has run out. Duration uses the format `1d1h1m1s`.
+
+___
 **Command:** `/bungeeperms group <groupname> removeperm <permission> [server [world]]`  
 **Permission:** bungeeperms.group.perms.remove  
 **Description:** Remove a permission from the given group.
+
+___
+**Command:** `/bungeeperms group <groupname> removetimedperm <permission> [server [world]]`  
+**Permission:** bungeeperms.group.perms.remove  
+**Description:** Remove a timed permission from the given group.
 
 ___
 **Command:** `/bungeeperms group <groupname> has <permission> [server [world]]`  
@@ -213,9 +288,14 @@ ___
 **Description:** Checks if the given group has the given permission.
 
 ___
-**Command:** `/bungeeperms group <groupname> list`  
+**Command:** `/bungeeperms group <groupname> list [server [world]`  
 **Permission:** bungeeperms.group.perms.list  
-**Description:** Lists the permissions of the given group.
+**Description:** Lists the permissions of the given group. Server and world are optional; if included the permissions for the given world/server are included in the list. 
+
+___
+**Command:** `/bungeeperms group <groupname> listonly [server [world]`  
+**Permission:** bungeeperms.group.perms.list  
+**Description:** Lists the permissions of the given group. Server and world are optional; if included only the permissions for the given world/server are included in the list. 
 
 ___
 **Command:** `/bungeeperms promote <username> [ladder]`  
@@ -239,21 +319,19 @@ ___
 **Description:** Cleans up the permission.yml or mysql table **!BE VERY CAREFUL! Removes a lot of players from the permissions.yml if configured.**
 
 ___
-**Command:** `/bungeeperms backend [yaml|mysql|mysql2]`  
+**Command:** `/bungeeperms backend [yaml|mysql]`  
 **Permission:** bungeeperms.backend  
 **Description:** Shows the used permissions database (file or mysql table) [or migrates to the given database] **!BE CAREFUL! (MAKE A BACKUP BEFORE EXECUTING)**
 
 ___
-**Command:** `/bungeeperms migrate <backend [yaml|mysql|mysql2]|useuuid [true|false]|uuidplayerdb [None,YAML|MySQL]>`  
+**Command:** `/bungeeperms migrate <backend [yaml|mysql]|useuuid [true|false]>`  
 **Permission:** bungeeperms.migrate  
 **Description:** Does migrations of different data (permissions, uuid) or shows status **!BE CAREFUL! (MAKE A BACKUP BEFORE EXECUTING)**  
 **Explanation:**  
 `/bungeeperms migrate backend`: Shows which backend you are currently using.  
-`/bungeeperms migrate backend <yaml|mysql|mysql2>`: Converts your current backend to the new backend.  
+`/bungeeperms migrate backend <yaml|mysql>`: Converts your current backend to the new backend.  
 `/bungeeperms migrate useuuid`: Shows how players are identified.  
-`/bungeeperms migrate useuuid <true|false>`: Convert your backend to use UUIDs or not.  
-`/bungeeperms migrate uuidplayerdb`: Shows where UUIDs and playernames are saved.  
-`/bungeeperms migrate uuidplayerdb <None|YAML|MySQL>`: Converts the database to the given type.  
+`/bungeeperms migrate useuuid <true|false>`: Convert your backend to use UUIDs or not.
 
 ___
 **Command:** `/bungeeperms uuid <player|uuid> [-rm]`  
