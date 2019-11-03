@@ -47,6 +47,11 @@ groups:
 
 ## User nodes
 - groups: the groups the player is in.
+- timedgroups: the timed groups the player is in.
 - permissions: the extra permissions of the user
-\
-lmao
+- timedpermissions: the extra timed permissions of the user
+- display: the display text of the user
+- prefix: the prefix of the user
+- suffix: the suffix of the user
+
+Note in BP4 the `permissions.yml` is split into 2 files for groups and users respectively: `permissionsusers.yml` and `permissionsgroups.yml`.
