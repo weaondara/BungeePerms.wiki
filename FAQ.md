@@ -10,7 +10,7 @@
   - a db user  
   - server running BP with `yaml` backend  
   
-Set your mysql credentials in all your BP configs. Then type `bp migrate backend mysql2` in one of your server consoles and wait until BP has finished the migration. After that change the backend type in every BP config to `mysql2` and type `bp reload` in any server console.  
+Set your mysql credentials in all your BP configs. Then type `bp migrate backend mysql` in one of your server consoles and wait until BP has finished the migration. After that change the backend type in every BP config to `mysql` and type `bp reload` in any server console.  
 
 ***
 
