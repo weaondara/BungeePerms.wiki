@@ -97,7 +97,7 @@ ___
 Server and world are optional; if included the permissions for the given world/server are included in the list. 
 **Example:**
 ```
-/bungeeperms user tuxillator listonly lobby
+/bungeeperms user tuxillator list lobby
 ```
 yields
 ```
@@ -122,24 +122,24 @@ minecraft.command.gamemode (own | lobby)
 These rules show the user in question has permission to use TeleportSigns via membership of the `visitor` group. He can also set the gamemode on the `lobby` server via the permission being applied directly to this user.
 
 ___
-**Command:** `/bungeeperms user <user> addgroup <groupname>`  
+**Command:** `/bungeeperms user <user> addgroup <groupname> [server [world]]`  
 **Permission:** bungeeperms.user.group.add  
-**Description:** Adds the user to the given group. Note the user will automatically have implicit membership to all inherited groups.
+**Description:** Adds the user to the given group. Note the user will automatically have implicit membership to all inherited groups. Server and world are optional; if included the group is only considered for the given world/server.
 
 ___
-**Command:** `/bungeeperms user <user> addtimedgroup <groupname> <duration>`  
+**Command:** `/bungeeperms user <user> addtimedgroup <groupname> <duration> [server [world]]`  
 **Permission:** bungeeperms.user.group.add  
-**Description:** Adds the user to the given group. The group is revoked after duration has run out. Duration uses the format `1d1h1m1s`. Note the user will automatically have implicit membership to all inherited groups.
+**Description:** Adds the user to the given group. The group is revoked after duration has run out. Duration uses the format `1d1h1m1s`. Note the user will automatically have implicit membership to all inherited groups. Server and world are optional; if included the group is only considered for the given world/server.
 
 ___
-**Command:** `/bungeeperms user <user> removegroup <groupname>`  
+**Command:** `/bungeeperms user <user> removegroup <groupname> [server [world]]`  
 **Permission:** bungeeperms.user.group.remove  
-**Description:** Removes the user from the given group.
+**Description:** Removes the user from the given group. Server and world are optional; if included the group is only considered for the given world/server.
 
 ___
-**Command:** `/bungeeperms user <user> removetimedgroup <groupname>`  
+**Command:** `/bungeeperms user <user> removetimedgroup <groupname> [server [world]]`  
 **Permission:** bungeeperms.user.group.remove  
-**Description:** Removes the user from the given timed group.
+**Description:** Removes the user from the given timed group. Server and world are optional; if included the group is only considered for the given world/server.
 
 ___
 **Command:** `/bungeeperms user <user> setgroup <groupname>`  
@@ -208,22 +208,22 @@ ___
 **Description:** Delete the given group
 
 ___
-**Command:** `/bungeeperms group <groupname> addinherit <group>`  
+**Command:** `/bungeeperms group <groupname> addinherit <group> [server [world]]`  
 **Permission:** bungeeperms.group.inheritances.add  
 **Description:** Adds a inheritance to the given group
 
 ___
-**Command:** `/bungeeperms group <groupname> addtimedinherit <group> <duration>`  
+**Command:** `/bungeeperms group <groupname> addtimedinherit <group> <duration> [server [world]]`  
 **Permission:** bungeeperms.group.inheritances.add  
 **Description:** Adds a timed inheritance to the given group. The inheritance is removed after duration has run out. Duration uses the format `1d1h1m1s`.
 
 ___
-**Command:** `/bungeeperms group <groupname> removeinherit <group>`  
+**Command:** `/bungeeperms group <groupname> removeinherit <group> [server [world]]`  
 **Permission:** bungeeperms.group.inheritances.remove  
 **Description:** Remove a inheritance from the given group
 
 ___
-**Command:** `/bungeeperms group <groupname> removetimedinherit <group>`  
+**Command:** `/bungeeperms group <groupname> removetimedinherit <group> [server [world]]`  
 **Permission:** bungeeperms.group.inheritances.remove  
 **Description:** Remove a timed inheritance from the given group
 
