@@ -47,13 +47,55 @@ First a full Config file, for a BungeeCord Server and for a Spigot Server. After
 
 ## Spigot configuration file
 
-	backend:		type: YAML		useuuids: true		saveAllUsers: true		deleteUsersOnCleanup: false		uuidfetchercooldown: 3000	mysql:		user: bungeeperms		password: password		tableprefix: bungeeperms_		url: jdbc:mysql://localhost:3306/bungeeperms?autoReconnect=true&dontTrackOpenResources=true	debug:		path: plugins/BungeePerms/debug.log		showexceptions: true		showlogs: false	permissions:		useregexperms: false		grouppermission: true		resolvingmode: SEQUENTIAL		servername: servername		allowops: true		superpermscompat: false	ingame:		notify:			promote: false			demote: false		tabcomplete: false		terminate:			prefix:				reset: true				space: true			suffix:				reset: true				space: true	offlinecleanup:		interval: 1800		threshold: 600	misc:		async-commands: true		locale: en-GB		network:		standalone: false	version: 1
+	backend:
+		type: YAML
+		useuuids: true
+		saveAllUsers: true
+		deleteUsersOnCleanup: false
+		uuidfetchercooldown: 3000
+	mysql:
+		user: bungeeperms
+		password: password
+		tableprefix: bungeeperms_
+		url: jdbc:mysql://localhost:3306/bungeeperms?autoReconnect=true&dontTrackOpenResources=true
+	debug:
+		path: plugins/BungeePerms/debug.log
+		showexceptions: true
+		showlogs: false
+	permissions:
+		useregexperms: false
+		grouppermission: true
+		resolvingmode: SEQUENTIAL
+		servername: servername
+		allowops: true
+		superpermscompat: false
+	ingame:
+		notify:
+			promote: false
+			demote: false
+		tabcomplete: false
+		terminate:
+			prefix:
+				reset: true
+				space: true
+			suffix:
+				reset: true
+				space: true
+	offlinecleanup:
+		interval: 1800
+		threshold: 600
+	misc:
+		async-commands: true
+		locale: en-GB
+		network:
+		standalone: false
+	version: 1
 
 ## General options
 
 ### backend  
 `type:` the backend for the permissions. Available options: `YAML`,`MYSQL`  
-`useuuids:` should BP use UUIDs to recognize users? Available options: `true`,`false`  
+`useuuids:` should BP use UUIDs to recognize users? Available options: `true`,`false` Please note that if you disable this, other plugins like BungeeChat won't work with BungeePerms.  
 `saveAllUsers: ` should BP save all Users, even users who have default ranks/permissions? Available options: `true`,`false`  
 `deleteUsersOnCleanup: ` should Users with default ranks and permissions be deleted when using the cleanup command? Available options: `true`,`false`  
 `uuidfetchercooldown: ` this is the cooldown needed when asking Mojang for UUIDS. You don't need to change that.  
