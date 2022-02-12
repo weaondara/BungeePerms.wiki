@@ -21,6 +21,11 @@ ___
 **Permission:** bungeeperms.overview  
 **Description:** Shows a compact overview of all groups.
 
+ ___
+**Command:** `/bungeeperms search <permission>`  
+**Permission:** bungeeperms.search
+**Description:** Lists all groups and users where the given permission is set.
+
 ## Managing Users
 
 **Command:** `/bungeeperms users [-c]`  
