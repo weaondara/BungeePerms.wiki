@@ -23,7 +23,7 @@ ___
 
  ___
 **Command:** `/bungeeperms search <permission>`  
-**Permission:** bungeeperms.search
+**Permission:** bungeeperms.search  
 **Description:** Lists all groups and users where the given permission is set.
 
 ## Managing Users
